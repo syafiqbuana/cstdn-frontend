@@ -1,0 +1,10 @@
+export type Member = {
+  id: number;
+  name: string;
+  instagram: string;
+  quote: string;
+  image: string;
+};
+
+// Placeholder until the custom image endpoint is wired up.
+export const PLACEHOLDER_IMAGE = "/1.jpg";

@@ -1,0 +1,254 @@
+[
+	{
+		"id": 1,
+		"name": "Adnan Febrian Nur Rizqullah",
+		"instagram": "adnan_iannn",
+		"quote": "Meskipun terlihat mustahil bagi kita, tetap langitkan, sebab tak ada yang mustahil bagi Allah SWT.",
+		"image": "adnan.jpg"
+	},
+	{
+		"id": 2,
+		"name": "Afiv Adnan Rozaky",
+		"instagram": "afivadnn",
+		"quote": "Obat dari tenangnya jiwa adalah menerima dan meyakini bahwa takdir Allah itu selalu baik",
+		"image": "afiv.jpg"
+	},
+	{
+		"id": 3,
+		"name": "Alan Primadhani Ar Rizqi",
+		"instagram": "aln.prmdhni",
+		"quote": "Hari ini sulit, tapi bukan berarti besok sama",
+		"image": "alan.jpg"
+	},
+	{
+		"id": 4,
+		"name": "Alin Adila Subkhi",
+		"instagram": "alinadls_",
+		"quote": "bebas tak terbatas ",
+		"image": "alin.jpg"
+	},
+	{
+		"id": 5,
+		"name": "Anggita Restu Meilani",
+		"instagram": "anggitarestu__",
+		"quote": "Proses itu nya fokus lah pada satu tujuan itu",
+		"image": "anggita.jpg"
+	},
+	{
+		"id": 6,
+		"name": "Azril Wiji Pratama",
+		"instagram": "azrielz_",
+		"quote": "Batasmu hanya sejauh keyakinanmu",
+		"image": "azril.jpg"
+	},
+	{
+		"id": 7,
+		"name": "Bella Anindya Putri",
+		"instagram": "bellaanindya",
+		"quote": "Jangan takut gagal, takutlah karena tidak pernah mencoba",
+		"image": "bella.jpg"
+	},
+	{
+		"id": 8,
+		"name": "Bintang Ramadhan",
+		"instagram": "bintang.rmdhn",
+		"quote": "Konsisten kecil yang mengalahkan niat besar yang cuma niat",
+		"image": "bintang.jpg"
+	},
+	{
+		"id": 9,
+		"name": "Citra Ayu Lestari",
+		"instagram": "citraayuu",
+		"quote": "Bersabarlah, setiap proses punya waktu yang tepat",
+		"image": "citra.jpg"
+	},
+	{
+		"id": 10,
+		"name": "Daffa Alfarizi",
+		"instagram": "daffaafrz",
+		"quote": "Coding itu seperti menulis puisi, harus rapi dan bermakna",
+		"image": "daffa.jpg"
+	},
+	{
+		"id": 11,
+		"name": "Dinda Maharani",
+		"instagram": "dindamhrni",
+		"quote": "Jadilah versi terbaik dirimu sendiri, bukan tiruan orang lain",
+		"image": "dinda.jpg"
+	},
+	{
+		"id": 12,
+		"name": "Eka Nur Hidayah",
+		"instagram": "ekanrhdyh",
+		"quote": "Usaha tidak akan mengkhianati hasil",
+		"image": "eka.jpg"
+	},
+	{
+		"id": 13,
+		"name": "Fajar Nugroho",
+		"instagram": "fajarngh",
+		"quote": "Impian tanpa rencana hanyalah angan-angan",
+		"image": "fajar.jpg"
+	},
+	{
+		"id": 14,
+		"name": "Gita Safitri",
+		"instagram": "gitasaftr",
+		"quote": "Tetap rendah hati meski sudah bisa banyak hal",
+		"image": "gita.jpg"
+	},
+	{
+		"id": 15,
+		"name": "Hafidz Maulana",
+		"instagram": "hafidzmln",
+		"quote": "Disiplin adalah jembatan antara tujuan dan pencapaian",
+		"image": "hafidz.jpg"
+	},
+	{
+		"id": 16,
+		"name": "Intan Permata",
+		"instagram": "intanprmata",
+		"quote": "Perempuan kuat itu yang tidak berhenti belajar",
+		"image": "intan.jpg"
+	},
+	{
+		"id": 17,
+		"name": "Joko Prasetyo",
+		"instagram": "jokoprstyo",
+		"quote": "Sederhana itu indah, asal jangan malas",
+		"image": "joko.jpg"
+	},
+	{
+		"id": 18,
+		"name": "Kartika Sari",
+		"instagram": "kartikasrii",
+		"quote": "Hidup cuma sekali, jadi berhenti buang waktu untuk hal yang salah",
+		"image": "kartika.jpg"
+	},
+	{
+		"id": 19,
+		"name": "Lukman Hakim",
+		"instagram": "lukmanhkm",
+		"quote": "Ilmu itu paling ringan jika dibagi, paling berat jika ditimbun",
+		"image": "lukman.jpg"
+	},
+	{
+		"id": 20,
+		"name": "Maya Anggraini",
+		"instagram": "mayaanggrn",
+		"quote": "Percaya pada proses, hasil akan datang tepat waktu",
+		"image": "maya.jpg"
+	},
+	{
+		"id": 21,
+		"name": "Nanda Pratama",
+		"instagram": "nandaprtm",
+		"quote": "Jangan bandingkan langkah orang lain dengan langkahmu",
+		"image": "nanda.jpg"
+	},
+	{
+		"id": 22,
+		"name": "Oktavia Rahmawati",
+		"instagram": "oktaviarah",
+		"quote": "Satu baris kode hari ini, seribu kemungkinan esok",
+		"image": "oktavia.jpg"
+	},
+	{
+		"id": 23,
+		"name": "Putra Ramadhan",
+		"instagram": "putrarmdn",
+		"quote": "Gagal itu opsi, menyerah bukan",
+		"image": "putra.jpg"
+	},
+	{
+		"id": 24,
+		"name": "Qori Nur Aini",
+		"instagram": "qorinuraini",
+		"quote": "Doa dan kerja harus sejalan",
+		"image": "qori.jpg"
+	},
+	{
+		"id": 25,
+		"name": "Rizky Aditya",
+		"instagram": "rizkyadtya",
+		"quote": "Jadwal sibuk bukan alasan untuk tidak berkembang",
+		"image": "rizky.jpg"
+	},
+	{
+		"id": 26,
+		"name": "Salsabila Zahra",
+		"instagram": "salsabilazh",
+		"quote": "Cantik itu saat hati dan ilmu sama-sama terisi",
+		"image": "salsabila.jpg"
+	},
+	{
+		"id": 27,
+		"name": "Taufik Hidayat",
+		"instagram": "taufikhdyt",
+		"quote": "Kalah itu wajar, tapi kalah tanpa belajar itu pilihan",
+		"image": "taufik.jpg"
+	},
+	{
+		"id": 28,
+		"name": "Umi Kalsum",
+		"instagram": "umikalsum_",
+		"quote": "Sabar itu pahit, tapi manisnya luar biasa",
+		"image": "umi.jpg"
+	},
+	{
+		"id": 29,
+		"name": "Vino Ardiansyah",
+		"instagram": "vinoardn",
+		"quote": "Konsisten bukan soal niat besar, soal langkah kecil tiap hari",
+		"image": "vino.jpg"
+	},
+	{
+		"id": 30,
+		"name": "Wahyu Setiawan",
+		"instagram": "wahyusetia",
+		"quote": "Teknologi hanya alat, manusia yang menentukan arahnya",
+		"image": "wahyu.jpg"
+	},
+	{
+		"id": 31,
+		"name": "Xena Larasati",
+		"instagram": "xenalaras",
+		"quote": "Berani beda itu awal dari berani sukses",
+		"image": "xena.jpg"
+	},
+	{
+		"id": 32,
+		"name": "Yoga Pratama",
+		"instagram": "yogaptrm",
+		"quote": "Latihan hari ini adalah kemampuan besok",
+		"image": "yoga.jpg"
+	},
+	{
+		"id": 33,
+		"name": "Zahra Aulia",
+		"instagram": "zahraaulia",
+		"quote": "Hati yang tenang melahirkan ide yang jernih",
+		"image": "zahra.jpg"
+	},
+	{
+		"id": 34,
+		"name": "Arif Budiman",
+		"instagram": "arifbudmn",
+		"quote": "Rekan kerja yang baik lebih berharga dari ide brilian",
+		"image": "arif.jpg"
+	},
+	{
+		"id": 35,
+		"name": "Banu Fadillah",
+		"instagram": "banufadllh",
+		"quote": "Jangan takut bertanya, malu bertanya sesat di jalan",
+		"image": "banu.jpg"
+	},
+	{
+		"id": 36,
+		"name": "Cindy Oktaviani",
+		"instagram": "cindyoktav",
+		"quote": "Kerja keras mengalahkan bakat jika bakat malas",
+		"image": "cindy.jpg"
+	}
+]
