@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, useEffect, useRef, useSyncExternalStore } from "react";
-import { AtSign } from "lucide-react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { GithubIcon, InstagramIcon } from "@hugeicons/core-free-icons";
 import Carousel from "@/components/Carousel";
 import { PLACEHOLDER_IMAGE, type Member } from "@/lib/members";
 
@@ -81,10 +82,31 @@ export default function MemberCarousel({ members }: { members: Member[] }) {
           aria-hidden="true"
         />
         <h3 className="text-2xl font-bold leading-snug">{current.name}</h3>
-        <p className="mt-1.5 flex items-center gap-1 text-sm text-zinc-400">
-          <AtSign className="h-4 w-4" aria-hidden="true" />
-          {current.instagram}
-        </p>
+        {current.instagram && (
+          <p className="mt-1.5 flex items-center gap-1 text-sm text-zinc-400">
+            <HugeiconsIcon
+              icon={InstagramIcon}
+              size={16}
+              strokeWidth={1.8}
+              className="h-4 w-4"
+              aria-hidden="true"
+            />
+            {current.instagram}
+          </p>
+        )}
+
+        {current.github && (
+          <p className="mt-1.5 flex items-center gap-1 text-sm text-zinc-400">
+            <HugeiconsIcon
+              icon={GithubIcon}
+              size={16}
+              strokeWidth={1.8}
+              className="h-4 w-4"
+              aria-hidden="true"
+            />
+            {current.github}
+          </p>
+        )}
         <p className="mt-4 max-w-md text-lg italic leading-relaxed text-zinc-300">
           &ldquo;{current.quote.trim()}&rdquo;
         </p>

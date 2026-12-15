@@ -2,21 +2,23 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { AtSign, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { GithubIcon, InstagramIcon } from "@hugeicons/core-free-icons";
 import { PLACEHOLDER_IMAGE, type Member } from "@/lib/members";
 
 const GROUP_SIZE = 9;
 
 function MemberCard({ member }: { member: Member }) {
   return (
-    <article className="group flex h-full w-full min-w-0 items-start gap-3.5 p-3.5  ">
+    <article className="group flex h-full w-full min-w-0 items-start gap-3.5 p-2.5  ">
       <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-zinc-800 ring-1 ring-white/5 sm:h-20 sm:w-20">
         <Image
           src={member.image || PLACEHOLDER_IMAGE}
           alt={member.name}
           fill
           sizes="(min-width: 640px) 80px, 64px"
-          className="object-cover transition-transform duration-300 group-hover:scale-105"
+          className="object-cover"
         />
       </div>
 
@@ -26,10 +28,35 @@ function MemberCard({ member }: { member: Member }) {
           <h3 className="truncate text-sm font-semibold leading-none text-zinc-100 sm:text-[15px]">
             {member.name}
           </h3>
-          <p className="mt-1 flex items-center gap-1 text-xs leading-none text-zinc-400">
-            <AtSign className="h-3 w-3 shrink-0 text-zinc-500" aria-hidden="true" />
-            <span className="truncate">{member.instagram}</span>
-          </p>
+          {(member.instagram || member.github) && (
+            <p className="mt-1 flex items-center gap-3 text-xs leading-none text-zinc-400">
+              {member.instagram && (
+                <span className="flex min-w-0 items-center gap-1">
+                  <HugeiconsIcon
+                    icon={InstagramIcon}
+                    size={12}
+                    strokeWidth={1.8}
+                    className="h-3 w-3 shrink-0 text-zinc-500"
+                    aria-hidden="true"
+                  />
+                  <span className="min-w-0 truncate">{member.instagram}</span>
+                </span>
+              )}
+
+              {member.github && (
+                <span className="flex min-w-0 items-center gap-1">
+                  <HugeiconsIcon
+                    icon={GithubIcon}
+                    size={12}
+                    strokeWidth={1.8}
+                    className="h-3 w-3 shrink-0 text-zinc-500"
+                    aria-hidden="true"
+                  />
+                  <span className="min-w-0 truncate">{member.github}</span>
+                </span>
+              )}
+            </p>
+          )}
         </div>
 
         <p className="mt-1.5 line-clamp-2 break-words text-xs leading-snug text-zinc-400/90">

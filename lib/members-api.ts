@@ -28,6 +28,7 @@ function toMember(api: ApiMember): Member {
     id: api.id,
     name: api.fullname,
     instagram: api.instagram_username ?? "",
+    github: api.github_username ?? "",
     quote: api.motto ?? "",
     image: api.image_url ?? PLACEHOLDER_IMAGE,
   };

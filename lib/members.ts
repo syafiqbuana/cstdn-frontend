@@ -2,6 +2,7 @@ export type Member = {
   id: number;
   name: string;
   instagram: string;
+  github: string;
   quote: string;
   image: string;
 };

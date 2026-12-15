@@ -20,7 +20,7 @@ export default function Hero() {
 
       <div className="relative z-10 flex w-full max-w-6xl flex-col items-start text-left">
         <h1 className="text-3xl font-bold text-white sm:text-6xl lg:text-5xl">
-          The Coolest Students Union
+          Lorem ipsum dolor sit amet .
         </h1>
 
         <p className="mt-4 max-w-xl text-base leading-relaxed text-zinc-400 sm:text-lg">

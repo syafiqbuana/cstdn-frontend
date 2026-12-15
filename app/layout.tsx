@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import DevDiagnostics from "@/components/DevDiagnostics";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -25,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        {process.env.NODE_ENV !== "production" && <DevDiagnostics />}
+        {process.env.NODE_ENV !== "production"}
         {children}
       </body>
     </html>
