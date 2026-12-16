@@ -46,10 +46,9 @@ async function fetchMembersPage(page: number): Promise<MembersPage> {
 
 export async function getMembers(): Promise<Member[]> {
   "use cache";
-  // Refresh di latar belakang setelah 5 menit, simpan hingga 1 jam jika belum ada request baru.
   cacheLife({
-    revalidate: 60 * 5, // 5 menit (300 detik)
-    expire: 60 * 60, // 1 jam (3600 detik)
+    revalidate: 60 * 5,
+    expire: 60 * 30,
   });
   cacheTag("members");
 
