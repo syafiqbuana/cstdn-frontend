@@ -9,6 +9,14 @@ import { PLACEHOLDER_IMAGE, type Member } from "@/lib/members";
 
 const GROUP_SIZE = 9;
 
+function isGif(src: string): boolean {
+  try {
+    return new URL(src).pathname.toLowerCase().endsWith(".gif");
+  } catch {
+    return false;
+  }
+}
+
 function MemberCard({ member }: { member: Member }) {
   return (
     <article className="relative flex h-full w-full min-w-0  items-start gap-3.5 p-2.5">
@@ -20,6 +28,7 @@ function MemberCard({ member }: { member: Member }) {
             alt=""
             fill
             sizes="(min-width: 1024px) 33vw, 100vw"
+            unoptimized={isGif(member.backgroundImage)}
             aria-hidden="true"
             className="hidden object-cover opacity-70 lg:block rounded-2xl"
           />
