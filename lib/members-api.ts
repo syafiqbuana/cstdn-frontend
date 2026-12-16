@@ -8,6 +8,7 @@ type ApiMember = {
   github_username: string | null;
   order: number;
   image_url: string | null;
+  background_image_url: string | null;
   motto: string | null;
 };
 
@@ -31,6 +32,7 @@ function toMember(api: ApiMember): Member {
     github: api.github_username ?? "",
     quote: api.motto ?? "",
     image: api.image_url ?? PLACEHOLDER_IMAGE,
+    backgroundImage: api.background_image_url ?? "",
   };
 }
 
@@ -44,8 +46,11 @@ async function fetchMembersPage(page: number): Promise<MembersPage> {
 
 export async function getMembers(): Promise<Member[]> {
   "use cache";
-  // Data rarely changes: refresh daily, keep for a week.
-  cacheLife("days");
+  // Refresh di latar belakang setelah 5 menit, simpan hingga 1 jam jika belum ada request baru.
+  cacheLife({
+    revalidate: 60 * 5, // 5 menit (300 detik)
+    expire: 60 * 60, // 1 jam (3600 detik)
+  });
   cacheTag("members");
 
   try {
@@ -62,8 +67,6 @@ export async function getMembers(): Promise<Member[]> {
       .sort((a, b) => a.order - b.order)
       .map(toMember);
   } catch (error) {
-    // Expected failure (e.g. backend offline during build): return a
-    // serializable value instead of throwing so the build still succeeds.
     console.error("getMembers failed:", error);
     return [];
   }

@@ -11,7 +11,25 @@ const GROUP_SIZE = 9;
 
 function MemberCard({ member }: { member: Member }) {
   return (
-    <article className="group flex h-full w-full min-w-0 items-start gap-3.5 p-2.5  ">
+    <article className="relative flex h-full w-full min-w-0  items-start gap-3.5 p-2.5">
+      {/* Background landscape (desktop-only) hanya jika ada; kosongkan bila null */}
+      {member.backgroundImage && (
+        <>
+          <Image
+            src={member.backgroundImage}
+            alt=""
+            fill
+            sizes="(min-width: 1024px) 33vw, 100vw"
+            aria-hidden="true"
+            className="hidden object-cover opacity-70 lg:block rounded-2xl"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 hidden bg-gradient-to-r rounded-2xl from-zinc-950/85 via-zinc-950/70 to-zinc-950/85 lg:block"
+          />
+        </>
+      )}
+
       <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-lg bg-zinc-800 ring-1 ring-white/5 sm:h-20 sm:w-20">
         <Image
           src={member.image || PLACEHOLDER_IMAGE}
@@ -23,7 +41,7 @@ function MemberCard({ member }: { member: Member }) {
       </div>
 
       {/* Tinggi kontainer teks disamakan dengan foto (h-16 / sm:h-20) dan didistribusikan dari atas ke bawah */}
-      <div className="flex min-h-16 min-w-0 flex-1 flex-col justify-between overflow-hidden sm:min-h-20">
+      <div className="relative flex min-h-16 min-w-0 flex-1 flex-col justify-between overflow-hidden sm:min-h-20">
         <div>
           <h3 className="truncate text-sm font-semibold leading-none text-zinc-100 sm:text-[15px]">
             {member.name}
@@ -31,7 +49,16 @@ function MemberCard({ member }: { member: Member }) {
           {(member.instagram || member.github) && (
             <p className="mt-1 flex items-center gap-3 text-xs leading-none text-zinc-400">
               {member.instagram && (
-                <span className="flex min-w-0 items-center gap-1">
+                <a
+                  href={
+                    member.instagram.startsWith("http")
+                      ? member.instagram
+                      : `https://instagram.com/${member.instagram.replace(/^@/, "")}`
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-w-0 items-center gap-1 underline"
+                >
                   <HugeiconsIcon
                     icon={InstagramIcon}
                     size={12}
@@ -40,20 +67,30 @@ function MemberCard({ member }: { member: Member }) {
                     aria-hidden="true"
                   />
                   <span className="min-w-0 truncate">{member.instagram}</span>
-                </span>
+                </a>
               )}
 
               {member.github && (
-                <span className="flex min-w-0 items-center gap-1">
+                <a
+                  href={
+                    member.github.startsWith("http")
+                      ? member.github
+                      : `https://github.com/${member.github.replace(/^@/, "")}`
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="flex min-w-0 items-center gap-1 underline"
+                >
                   <HugeiconsIcon
                     icon={GithubIcon}
                     size={12}
-                    strokeWidth={1.8}
+                    strokeWidth={1.8} 
                     className="h-3 w-3 shrink-0 text-zinc-500"
                     aria-hidden="true"
                   />
                   <span className="min-w-0 truncate">{member.github}</span>
-                </span>
+                </a>
               )}
             </p>
           )}
@@ -73,7 +110,10 @@ export default function MemberGrid({ members }: { members: Member[] }) {
   if (members.length === 0) return null;
 
   const groupCount = Math.ceil(members.length / GROUP_SIZE);
-  const visible = members.slice(group * GROUP_SIZE, group * GROUP_SIZE + GROUP_SIZE);
+  const visible = members.slice(
+    group * GROUP_SIZE,
+    group * GROUP_SIZE + GROUP_SIZE,
+  );
   const emptySlots = GROUP_SIZE - visible.length;
 
   const goTo = (next: number) =>
@@ -103,7 +143,10 @@ export default function MemberGrid({ members }: { members: Member[] }) {
 
       {/* Pagination kecil di pojok kanan bawah */}
       <div className="mt-3 flex items-center justify-end gap-2">
-        <span className="mr-1 text-xs tabular-nums text-zinc-500" aria-live="polite">
+        <span
+          className="mr-1 text-xs tabular-nums text-zinc-500"
+          aria-live="polite"
+        >
           {String(group + 1).padStart(2, "0")}
           <span className="mx-1 text-zinc-700">/</span>
           {String(groupCount).padStart(2, "0")}

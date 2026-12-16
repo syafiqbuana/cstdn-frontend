@@ -5,6 +5,7 @@ export type Member = {
   github: string;
   quote: string;
   image: string;
+  backgroundImage: string;
 };
 
 // Placeholder until the custom image endpoint is wired up.
