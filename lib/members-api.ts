@@ -44,27 +44,32 @@ async function fetchMembersPage(page: number): Promise<MembersPage> {
   return res.json();
 }
 
-export async function getMembers(): Promise<Member[]> {
+async function fetchMembersCached(): Promise<Member[]> {
   "use cache";
   cacheLife({
+    stale: 60 * 5,
     revalidate: 60 * 5,
     expire: 60 * 30,
   });
   cacheTag("members");
 
-  try {
-    const first = await fetchMembersPage(1);
-    const rest = await Promise.all(
-      Array.from(
-        { length: first.meta.last_page - 1 },
-        (_, i) => fetchMembersPage(i + 2)
-      )
-    );
+  const first = await fetchMembersPage(1);
+  const rest = await Promise.all(
+    Array.from(
+      { length: first.meta.last_page - 1 },
+      (_, i) => fetchMembersPage(i + 2)
+    )
+  );
 
-    return [first, ...rest]
-      .flatMap((page) => page.data)
-      .sort((a, b) => a.order - b.order)
-      .map(toMember);
+  return [first, ...rest]
+    .flatMap((page) => page.data)
+    .sort((a, b) => a.order - b.order)
+    .map(toMember);
+}
+
+export async function getMembers(): Promise<Member[]> {
+  try {
+    return await fetchMembersCached();
   } catch (error) {
     console.error("getMembers failed:", error);
     return [];
